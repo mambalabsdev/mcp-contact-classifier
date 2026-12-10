@@ -4,7 +4,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@mambalabsdev/mcp-contact-classifier"
+        "@mambalabsdev/mcp-contact-classifier@1.2.1"
       ],
       "env": {
         "APIFY_TOKEN": "your-apify-token"
