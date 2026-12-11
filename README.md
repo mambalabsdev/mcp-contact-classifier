@@ -50,7 +50,7 @@ One contact in, one classified row out. Only the job title is required.
 
 ## Reading the output
 
-21 flat `snake_case` fields, one row per contact. `department` is one of 12, `seniority` one of 12, and `seniority_rank` is 1 to 12 so a decision maker filter is a comparison rather than a list of strings. `classification_rule` names the rule that fired, which is what makes the decision auditable.
+26 flat `snake_case` fields, one row per contact. `department` is one of 12, `seniority` one of 12, and `seniority_rank` is 1 to 12 so a decision maker filter is a comparison rather than a list of strings. `classification_rule` names the rule that fired, which is what makes the decision auditable. `buying_role` (economic buyer, decision maker, champion, or end user) and `persona_label` (for example `VP, sales`) fill a CRM persona field directly.
 
 With no `LLM_API_KEY` set, titles the rules cannot place come back null. The row is still returned.
 
